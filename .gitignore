@@ -1,0 +1,22 @@
+# Dependencies
+/vendor/
+
+# Environment / credentials — never commit these
+.env
+
+# Generated log files
+/src/logs/*
+!/src/logs/.gitkeep
+
+# PHPUnit cache
+.phpunit.result.cache
+
+# IDE
+/.idea/
+*.iws
+/out/
+/.idea_modules/
+
+# OS
+.DS_Store
+Thumbs.db
